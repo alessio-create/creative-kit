@@ -1,0 +1,21 @@
+{
+  "name": "creative-kit",
+  "private": true,
+  "type": "module",
+  "description": "Static social and ad creatives as code: a library of proven layouts that agents list, read and render to PNG over MCP.",
+  "scripts": {
+    "build": "esbuild src/index.tsx --bundle --platform=node --format=esm --packages=external --jsx=automatic --outfile=dist/lib.mjs --log-level=warning",
+    "examples": "node scripts/examples.mjs",
+    "check": "node scripts/check.mjs",
+    "catalog": "node scripts/catalog.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@fontsource/geist": "^5.3.1",
+    "esbuild": "^0.25.0"
+  }
+}
